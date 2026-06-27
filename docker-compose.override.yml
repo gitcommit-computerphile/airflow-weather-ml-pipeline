@@ -1,0 +1,3 @@
+# Intentionally empty — volume mounts caused issues with Astronomer's
+# internal compose generation. Inspect output files by exec-ing into the
+# scheduler container:  astro dev bash -c "ls /usr/local/airflow/data/"
